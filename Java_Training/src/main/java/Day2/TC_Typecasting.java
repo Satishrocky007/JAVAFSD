@@ -1,0 +1,28 @@
+package Day2;
+
+class Animal {
+
+	void sound() {
+		System.out.println("Animal sound");
+	}
+
+	class Dog extends Animal {
+		void bark() {
+			System.out.println("Dogs sound");
+		}
+	}
+
+	public class TC_Typecasting {
+
+		public void main(String[] args) {
+
+			Animal a = new Dog();
+			Dog d = (Dog) a;
+			a.sound();
+
+			d.sound();
+			d.bark();
+
+		}
+	}
+}
